@@ -1,0 +1,9 @@
+citra,kondisi,detektor,jumlah_titik,bentuk_deskriptor,byte_per_deskriptor,waktu_median_ms,nampan_%,daun_sehat_%,sekitar_bercak_%
+teh_041.png,mentah,ORB,484,484 x 32 (uint8),32,9.99369599981037,5.0,4.0,91.0
+teh_041.png,mentah,SIFT,343,343 x 128 (float32),512,89.56682899997759,28.999999999999996,40.0,32.0
+teh_041.png,sesudah praproses,ORB,397,397 x 32 (uint8),32,5.247652999969432,2.0,2.0,96.0
+teh_041.png,sesudah praproses,SIFT,178,178 x 128 (float32),512,83.53678200001013,26.0,32.0,42.0
+teh_001.png,mentah,ORB,38,38 x 32 (uint8),32,4.699685000105092,18.0,82.0,0.0
+teh_001.png,mentah,SIFT,175,175 x 128 (float32),512,81.25483100002384,49.0,51.0,0.0
+teh_001.png,sesudah praproses,ORB,21,21 x 32 (uint8),32,4.088721000016449,0.0,100.0,0.0
+teh_001.png,sesudah praproses,SIFT,66,66 x 128 (float32),512,75.865143999863,41.0,59.0,0.0
