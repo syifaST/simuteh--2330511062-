@@ -1,0 +1,6 @@
+Pertimbangan,Kondisi proyek,Bukti dari P11-P12
+Ketersediaan data,60 daun latih per kelas (sintetis); 180 citra tahap 2 untuk latih,"F1 saat 10 daun/kelas: SVM 0.97, TL 0.83, CNN+aug 0.20"
+Sumber daya komputasi,Laptop/Colab; GPU belum tentu selalu tersedia,Waktu latih SVM 1.4 dtk; TL fine-tuning 173.6 dtk
+Interpretabilitas,Petani/pengepul perlu alasan penurunan mutu,SVM menunjukkan persen/jumlah bercak secara langsung; CNN memerlukan pemeriksaan peta oklusi dan audit pola yang dipakai
+Kinerja pada data uji,Pembagian data identik dengan P11; uji hanya untuk evaluasi akhir,F1 uji SVM 0.983; TL fine-tuning 0.917
+Keputusan (rekomendasi awal kelompok),SVM fitur rekayasa (P11),"Pilih SVM fitur rekayasa: F1 CV 0.994 tidak tertinggal lebih dari 0,03 dari CNN terbaik (TL fine-tuning, F1 validasi 0.967); SVM lebih ringan dan fitur persen/jumlah bercak lebih mudah dijelaskan."
